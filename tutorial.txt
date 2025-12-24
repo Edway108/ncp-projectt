@@ -1,0 +1,63 @@
+cd về cmd/dev để chạy go run .
+
+cách test chạy 
+UC-001: User Registration 
+
+register
+mangahub register <username> <password>
+
+UC-002: User Authentication 
+
+login 
+mangahub login <username> <password>
+
+UC-003: Search Manga 
+
+mangahub manga search <key>
+mangahub manga search one
+
+UC-004: View Manga Details 
+mangahub grpc get <mangaid>
+mangahub grpc get m1
+
+UC-005: Add Manga to Library
+mangahub library add m1
+
+UC-006: Update Reading Progress 
+mangahub
+UC-007: Connect to TCP Sync Server 
+mangahub sync connect
+
+
+UC-009: Register for UDP Notifications 
+mangahub subscribe
+là sẽ mở kênh nghe 
+gửi update
+
+UC-010: Send Chapter Release Notification 
+mangahub progress update --chapter 32 --manga-id m40
+✓ Progress updated successfully
+là bên kia sẽ nhận 
+
+UC-011: Join Chat
+mangahub chat
+mở 2 terminal đăng nhập lại 
+có sẵn 2user quantran 123456
+và tanminh 123456
+
+UC-012: Send Chat Message 
+cứ gửi tin
+/help để coi thêm 
+UC-013: Handle User Disconnection 
+/quit
+
+UC-014: Retrieve Manga via gRPC 
+
+UC-015: Search Manga via gRPC 
+
+mangahub grpc get m1
+One Piece - Oda Eiichiro - Pirate adventure 
+
+UC-016: Update Progress via gRPC 
+mangahub grpc progress update --chapter 109 --manga-id m12
+✓ Progress updated successfully
